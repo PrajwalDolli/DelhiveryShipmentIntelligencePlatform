@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/DataBase/">
+    <File Path="01_CreateDatabase.sql" />
+    <File Path="02_CreateTables.sql" />
+    <File Path="03_StoredProcedures.sql" />
+    <File Path="04_Views.sql" />
+    <File Path="05_Indexes.sql" />
+    <File Path="06_SeedData.sql" />
+  </Folder>
+  <Folder Name="/GenAI/" />
+  <Folder Name="/UI/">
+    <File Path="app.js" />
+    <File Path="index.html" />
+    <File Path="style.css" />
+  </Folder>
+  <Project Path="Delhivery.API/Delhivery.API.csproj" />
+  <Project Path="Delhivery.Console/Delhivery.ConsoleApp.csproj" Id="48f0ccc9-a7cf-4b14-8255-2cce9bd887e7" />
+  <Project Path="Delhivery.Data/Delhivery.Data.csproj" Id="7f03569e-98e5-43fe-85cf-993c4c99d7f2" />
+  <Project Path="Delhivery.Domain/Delhivery.Domain.csproj" Id="d76affeb-cbe9-46ad-8fb9-7f609cb6a5f0" />
+</Solution>
